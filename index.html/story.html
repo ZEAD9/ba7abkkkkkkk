@@ -1,0 +1,300 @@
+
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>حكايتنا | Rawan's World</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&display=swap" rel="stylesheet">
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Cairo', sans-serif;
+      background: #090611;
+      color: white;
+      min-height: 100vh;
+      overflow-x: hidden;
+    }
+
+    body::before {
+      content: "";
+      position: fixed;
+      inset: 0;
+      background:
+        radial-gradient(circle at 20% 20%, #57216b55, transparent 35%),
+        radial-gradient(circle at 80% 70%, #a32d6850, transparent 35%);
+      z-index: -1;
+    }
+
+    .container {
+      width: min(900px, 90%);
+      margin: auto;
+      padding: 65px 0;
+    }
+
+    header {
+      text-align: center;
+      margin-bottom: 65px;
+    }
+
+    .tag {
+      color: #e5a6ff;
+      letter-spacing: 3px;
+      font-size: 13px;
+      direction: ltr;
+    }
+
+    h1 {
+      font-size: clamp(32px, 7vw, 55px);
+      margin: 15px 0;
+      background: linear-gradient(90deg, #fff, #e8a5ff, #ff9dc8);
+      -webkit-background-clip: text;
+      color: transparent;
+    }
+
+    .subtitle {
+      color: #c7b8d5;
+      font-size: 15px;
+    }
+
+    .timeline {
+      position: relative;
+      padding-right: 30px;
+    }
+
+    .timeline::before {
+      content: "";
+      position: absolute;
+      right: 8px;
+      top: 0;
+      bottom: 0;
+      width: 2px;
+      background: linear-gradient(#c77bff, #ff83bb, transparent);
+    }
+
+    .event {
+      position: relative;
+      margin-bottom: 35px;
+      animation: appear 1s ease both;
+    }
+
+    .event::before {
+      content: "";
+      position: absolute;
+      right: -28px;
+      top: 25px;
+      width: 13px;
+      height: 13px;
+      border-radius: 50%;
+      background: #e5a6ff;
+      box-shadow: 0 0 15px #e5a6ff;
+    }
+
+    .card {
+      background: #ffffff0c;
+      border: 1px solid #ffffff20;
+      border-radius: 20px;
+      padding: 25px;
+      backdrop-filter: blur(12px);
+      box-shadow: 0 10px 35px #00000030;
+      transition: .3s;
+    }
+
+    .card:hover {
+      transform: translateY(-4px);
+      border-color: #d58cff80;
+    }
+
+    .number {
+      color: #e4a2ff;
+      font-size: 12px;
+      letter-spacing: 2px;
+      direction: ltr;
+      display: inline-block;
+    }
+
+    h2 {
+      font-size: 23px;
+      margin: 10px 0;
+      color: #ffd1e8;
+    }
+
+    .card p {
+      color: #ddd2e8;
+      line-height: 2.1;
+      font-size: 15px;
+    }
+
+    .final-card {
+      text-align: center;
+      border-color: #d78cff70;
+      background: linear-gradient(145deg, #6b267b30, #a52c6330);
+    }
+
+    .final-card h2 {
+      color: #ffb5d8;
+    }
+
+    .heart {
+      font-size: 35px;
+      margin-bottom: 10px;
+      animation: beat 1.3s infinite;
+    }
+
+    .back {
+      display: block;
+      width: fit-content;
+      margin: 45px auto 0;
+      padding: 12px 30px;
+      border-radius: 30px;
+      text-decoration: none;
+      color: white;
+      background: linear-gradient(90deg, #963cc0, #d64d91);
+      box-shadow: 0 0 25px #b94cbb55;
+      transition: .3s;
+    }
+
+    .back:hover {
+      transform: scale(1.05);
+    }
+
+    footer {
+      text-align: center;
+      color: #85758f;
+      font-size: 12px;
+      margin-top: 50px;
+    }
+
+    @keyframes beat {
+      0%, 100% { transform: scale(1); }
+      50% { transform: scale(1.2); }
+    }
+
+    @keyframes appear {
+      from {
+        opacity: 0;
+        transform: translateY(25px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    @media (max-width: 600px) {
+      .container {
+        padding: 45px 0;
+      }
+
+      .card {
+        padding: 20px;
+      }
+
+      .card p {
+        font-size: 14px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <main class="container">
+
+    <header>
+      <div class="tag">OUR STORY</div>
+      <h1>حكايتنا ❤️</h1>
+      <p class="subtitle">حكاية بدأت في يناير، ولسه ليها مكان في القلب</p>
+    </header>
+
+    <section class="timeline">
+
+      <div class="event">
+        <div class="card">
+          <span class="number">01 · JANUARY</span>
+          <h2>البداية</h2>
+          <p>
+            في يناير بدأت حكايتنا، من مجرد تعارف بسيط،
+            لكن في وقت قصير بقينا قريبين من بعض،
+            وبعد أيام قليلة كانت مشاعرنا واضحة،
+            وبدأت حكاية ليها مكانة خاصة في قلبي.
+          </p>
+        </div>
+      </div>
+
+      <div class="event">
+        <div class="card">
+          <span class="number">02 · BEAUTIFUL DAYS</span>
+          <h2>أيام القرب</h2>
+          <p>
+            كانت فيه تفاصيل صغيرة بتفرق،
+            كلام وضحك واهتمام،
+            ولحظات كنت بحس فيها إن وجودك
+            بيضيف لحياتي حاجة جميلة ومختلفة.
+          </p>
+        </div>
+      </div>
+
+      <div class="event">
+        <div class="card">
+          <span class="number">03 · HARD TIMES</span>
+          <h2>الأيام الصعبة</h2>
+          <p>
+            مش كل الحكايات بتكون سهلة،
+            وكان بينا خلافات وسوء تفاهم،
+            وفي أوقات تصرفاتي ما كانتش صح،
+            وعرفت إن الحب مش كلام بس،
+            لكنه كمان احترام وتفاهم وتقدير.
+          </p>
+        </div>
+      </div>
+
+      <div class="event">
+        <div class="card">
+          <span class="number">04 · WHAT I LEARNED</span>
+          <h2>اللي اتعلمته</h2>
+          <p>
+            اتعلمت إن كل إنسان يستحق الراحة والاحترام،
+            وإن المشاعر الجميلة لازم يكون معاها
+            تقدير للحدود والاختيارات،
+            وإن الخير دايمًا هو الأهم.
+          </p>
+        </div>
+      </div>
+
+      <div class="event">
+        <div class="card final-card">
+          <div class="heart">❤️</div>
+          <span class="number">05 · MY BIGGEST WISH</span>
+          <h2>أمنيتي يا أم روڤان</h2>
+          <p>
+            أتمنى إنك تبقي مراتي يا أم روڤان،
+            وربنا يجمعنا مع بعض يا روح قلبي،
+            وييجي اليوم اللي أكون فيه واقف قدام باب بيتكم
+            طالب إيدك، ونبدأ سوا حياة مليانة حب
+            وراحة وستر ومودة.
+            دي أمنية من قلبي، وربنا وحده عالم
+            قد إيه نفسي تتحقق.
+          </p>
+        </div>
+      </div>
+
+    </section>
+
+    <a href="index.html" class="back">العودة للرئيسية</a>
+
+    <footer>
+      Made with love ❤️
+    </footer>
+
+  </main>
+</body>
+</html>

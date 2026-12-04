@@ -1,0 +1,122 @@
+
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#090711">
+  <title>Rawan | My World</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <div class="background">
+    <div class="glow glow-one"></div>
+    <div class="glow glow-two"></div>
+    <div class="stars" id="stars"></div>
+  </div>
+
+  <header class="navbar">
+    <div class="logo">R<span>♥</span></div>
+    <div class="nav-label">A WORLD MADE FOR YOU</div>
+    <button class="music-btn" id="musicBtn">
+      ♫ <span>Music</span>
+    </button>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="small-title">
+        <span></span> A LITTLE WORLD OF LOVE <span></span>
+      </div>
+
+      <h1>
+        Welcome to
+        <span class="rawan">Rawan's World</span>
+      </h1>
+
+      <p class="hero-text">
+        Some people make the world more beautiful
+        just by being in it.
+      </p>
+
+      <div class="heart-container">
+        <div class="heart-glow"></div>
+        <div class="heart">♥</div>
+        <div class="orbit orbit-one"></div>
+        <div class="orbit orbit-two"></div>
+      </div>
+
+      <p class="arabic-text">
+        عالم صغير... اتعمل مخصوص علشانك ❤️
+      </p>
+
+      <button class="start-btn" id="startBtn">
+        <span>اكتشفي عالمك</span>
+        <span class="arrow">←</span>
+      </button>
+
+      <div class="scroll-text">SCROLL TO EXPLORE</div>
+    </section>
+
+    <section class="chapters" id="chapters">
+      <div class="section-heading">
+        <span>OUR LITTLE STORY</span>
+        <h2>حكاية ليها مكان خاص</h2>
+        <p>كل فصل هنا بيحكي إحساس مختلف</p>
+      </div>
+
+      <div class="chapter-grid">
+
+        <article class="chapter-card" data-target="letter">
+          <div class="card-icon">✉</div>
+          <span>CHAPTER 01</span>
+          <h3>رسالة من القلب</h3>
+          <p>كلام يمكن متعرفش الأيام تقوله</p>
+          <div class="card-arrow">←</div>
+        </article>
+
+        <article class="chapter-card" data-target="story">
+          <div class="card-icon">♡</div>
+          <span>CHAPTER 02</span>
+          <h3>حكايتنا</h3>
+          <p>تفاصيل صغيرة صنعت حكاية كبيرة</p>
+          <div class="card-arrow">←</div>
+        </article>
+
+        <article class="chapter-card" data-target="memories">
+          <div class="card-icon">✧</div>
+          <span>CHAPTER 03</span>
+          <h3>ذكرياتنا</h3>
+          <p>لحظات تستحق أن تفضل موجودة</p>
+          <div class="card-arrow">←</div>
+        </article>
+
+        <article class="chapter-card" data-target="heart">
+          <div class="card-icon">♥</div>
+          <span>CHAPTER 04</span>
+          <h3>من قلبي ليكي</h3>
+          <p>مساحة لكل إحساس جميل</p>
+          <div class="card-arrow">←</div>
+        </article>
+
+      </div>
+    </section>
+
+    <section class="final-message">
+      <div class="final-heart">♥</div>
+      <h2>Made with love</h2>
+      <p>For Rawan, with all the little things words can't explain.</p>
+      <span>FOREVER A BEAUTIFUL STORY</span>
+    </section>
+  </main>
+
+  <audio id="backgroundMusic" loop>
+    <source src="assets/music.mp3" type="audio/mpeg">
+  </audio>
+
+  <script src="script.js"></script>
+</body>
+</html>

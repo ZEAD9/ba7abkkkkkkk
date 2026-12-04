@@ -1,0 +1,262 @@
+
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>A Letter For Rawan ❤️</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700&family=Playfair+Display:wght@600&display=swap" rel="stylesheet">
+
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  min-height: 100vh;
+  background:
+    radial-gradient(circle at center, #35172f, transparent 65%),
+    #090711;
+  color: #fff;
+  font-family: 'Cairo', sans-serif;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 30px 15px;
+  overflow-x: hidden;
+}
+
+.stars {
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+}
+
+.star {
+  position: absolute;
+  width: 2px;
+  height: 2px;
+  border-radius: 50%;
+  background: white;
+  box-shadow: 0 0 8px white;
+  animation: twinkle 3s infinite alternate;
+}
+
+@keyframes twinkle {
+  from { opacity: .15; }
+  to { opacity: 1; }
+}
+
+.container {
+  width: 100%;
+  max-width: 650px;
+  position: relative;
+  z-index: 2;
+  text-align: center;
+}
+
+.top-title {
+  color: #d6afca;
+  letter-spacing: 5px;
+  font-size: 11px;
+  direction: ltr;
+  margin-bottom: 30px;
+}
+
+.envelope {
+  font-size: 75px;
+  cursor: pointer;
+  animation: float 3s infinite ease-in-out;
+  filter: drop-shadow(0 0 20px #f18bbd);
+}
+
+@keyframes float {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-12px); }
+}
+
+.open-text {
+  color: #dcb5d3;
+  margin-top: 15px;
+  font-size: 14px;
+}
+
+.letter {
+  display: none;
+  margin-top: 30px;
+  padding: 35px 30px;
+  background: linear-gradient(145deg, #21152b, #17101e);
+  border: 1px solid #d69bc64d;
+  border-radius: 20px;
+  box-shadow: 0 0 50px #e27cba17;
+  text-align: right;
+  animation: appear 1s ease forwards;
+}
+
+@keyframes appear {
+  from {
+    opacity: 0;
+    transform: translateY(30px) scale(.96);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+.letter h1 {
+  text-align: center;
+  color: #f3a3cc;
+  font-size: 32px;
+  margin-bottom: 25px;
+}
+
+.letter p {
+  color: #e7d8e6;
+  font-size: 15px;
+  line-height: 2.5;
+  margin-bottom: 18px;
+}
+
+.special {
+  color: #f1bd81 !important;
+  border-right: 2px solid #e6b879;
+  padding-right: 15px;
+  margin: 25px 0;
+}
+
+.signature {
+  text-align: center;
+  color: #f18bbd !important;
+  font-size: 22px !important;
+  margin-top: 30px;
+}
+
+.open-btn {
+  margin-top: 25px;
+  background: linear-gradient(100deg, #a34e85, #64458e);
+  color: white;
+  border: 1px solid #ffffff30;
+  padding: 13px 32px;
+  border-radius: 30px;
+  font-family: inherit;
+  font-size: 15px;
+  cursor: pointer;
+  transition: .3s;
+}
+
+.open-btn:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 25px #e78bc4;
+}
+
+.back {
+  display: inline-block;
+  margin-top: 25px;
+  color: #d8b4d1;
+  text-decoration: none;
+  font-size: 13px;
+}
+
+@media(max-width:500px) {
+  .letter {
+    padding: 25px 20px;
+  }
+
+  .letter p {
+    font-size: 13px;
+    line-height: 2.3;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<div class="stars" id="stars"></div>
+
+<main class="container">
+
+  <div class="top-title">A LETTER FROM MY HEART</div>
+
+  <div class="envelope" id="envelope">💌</div>
+
+  <div class="open-text" id="openText">
+    فيه كلام كتير مستنيكي جواه
+  </div>
+
+  <button class="open-btn" id="openBtn">
+    افتحي رسالتك ❤️
+  </button>
+
+  <article class="letter" id="letter">
+
+    <h1>إلى رورو ❤️</h1>
+
+    <p>
+      يا رورو،
+      يمكن الكلام مهما كان كتير مش هيقدر يوصف كل اللي جوايا،
+      بس فيه حاجة نفسي تعرفيها، وهي إن وجودك بالنسبالي
+      مش مجرد لحظة حلوة في حياتي، أنا بشوفك جزء من أحلام
+      كتير نفسي أحققها.
+    </p>
+
+    <p>
+      وحشتيني موت يا رورو، وحشني وجودك وتفاصيلك
+      وكل الحاجات الصغيرة اللي كانت بتخلّي يومي مختلف.
+      يمكن مش بعرف أوصف قد إيه غيابك فارق معايا،
+      بس الحقيقة إن ليكي مكانة جوايا مش سهلة تتوصف.
+    </p>
+
+    <p class="special">
+      ونفسي ييجي اليوم اللي أخبط فيه على باب بيتكم،
+      وأكون جاي المرة دي بخطوة تليق بيكي وبمكانتك عندي،
+      وأطلبك بالحلال، وأبدأ معاكي حكاية تكون مبنية
+      على الحب والاحترام والتقدير.
+    </p>
+
+    <p>
+      مش مجرد كلام بيتقال، دي أمنية جوايا ونية
+      بتمنى ربنا يكتب لها الخير.
+    </p>
+
+    <p class="signature">
+      بحبك يا رورو ❤️
+    </p>
+
+  </article>
+
+  <a href="index.html" class="back">العودة للعالم الرئيسي ←</a>
+
+</main>
+
+<script>
+const stars = document.getElementById("stars");
+
+for(let i = 0; i < 100; i++) {
+  const star = document.createElement("span");
+  star.className = "star";
+  star.style.left = Math.random() * 100 + "%";
+  star.style.top = Math.random() * 100 + "%";
+  star.style.animationDelay = Math.random() * 4 + "s";
+  stars.appendChild(star);
+}
+
+const openBtn = document.getElementById("openBtn");
+const letter = document.getElementById("letter");
+const envelope = document.getElementById("envelope");
+const openText = document.getElementById("openText");
+
+openBtn.addEventListener("click", () => {
+  letter.style.display = "block";
+  envelope.style.display = "none";
+  openBtn.style.display = "none";
+  openText.style.display = "none";
+});
+</script>
+
+</body>
+</html>

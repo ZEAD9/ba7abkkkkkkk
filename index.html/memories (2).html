@@ -1,0 +1,336 @@
+
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ذكرياتنا | Rawan's World</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&display=swap" rel="stylesheet">
+
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Cairo', sans-serif;
+  min-height: 100vh;
+  color: white;
+  background: #090611;
+  overflow-x: hidden;
+}
+
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  background:
+    radial-gradient(circle at 15% 20%, #702b8850, transparent 35%),
+    radial-gradient(circle at 85% 75%, #c02e7440, transparent 35%);
+  z-index: -1;
+}
+
+.container {
+  width: min(850px, 90%);
+  margin: auto;
+  padding: 65px 0;
+}
+
+header {
+  text-align: center;
+  margin-bottom: 45px;
+}
+
+.tag {
+  color: #e6a6ff;
+  letter-spacing: 4px;
+  font-size: 12px;
+  direction: ltr;
+}
+
+h1 {
+  font-size: clamp(32px, 7vw, 52px);
+  margin: 15px 0;
+  background: linear-gradient(90deg, #fff, #e5a2ff, #ff9fc9);
+  -webkit-background-clip: text;
+  color: transparent;
+}
+
+.subtitle {
+  color: #cbbbd7;
+  line-height: 2;
+  font-size: 15px;
+}
+
+.memory {
+  padding: 25px;
+  margin: 25px 0;
+  border: 1px solid #ffffff20;
+  border-radius: 22px;
+  background: #ffffff0b;
+  backdrop-filter: blur(12px);
+  box-shadow: 0 10px 35px #00000030;
+  animation: appear 1s ease both;
+  transition: .3s;
+}
+
+.memory:hover {
+  transform: translateY(-5px);
+  border-color: #d58cff90;
+}
+
+.memory-number {
+  color: #e5a6ff;
+  font-size: 12px;
+  letter-spacing: 2px;
+  direction: ltr;
+  display: inline-block;
+}
+
+.memory h2 {
+  color: #ffd0e7;
+  font-size: 23px;
+  margin: 12px 0;
+}
+
+.memory p {
+  color: #ded3e8;
+  font-size: 15px;
+  line-height: 2.2;
+}
+
+.question {
+  text-align: center;
+  padding: 35px 22px;
+  margin-top: 35px;
+  border-radius: 25px;
+  border: 1px solid #d58cff70;
+  background: linear-gradient(145deg, #702b8830, #c02e7430);
+  box-shadow: 0 0 35px #a344aa20;
+}
+
+.question .heart {
+  font-size: 38px;
+  animation: beat 1.3s infinite;
+}
+
+.question h2 {
+  color: #ffb9d8;
+  font-size: 25px;
+  margin: 15px 0;
+}
+
+.question p {
+  color: #eee0f1;
+  line-height: 2.2;
+  font-size: 16px;
+}
+
+.closing {
+  text-align: center;
+  color: #e7c4f3;
+  line-height: 2.2;
+  margin-top: 35px;
+  padding: 20px;
+  font-size: 15px;
+  font-style: italic;
+}
+
+.back {
+  display: block;
+  width: fit-content;
+  margin: 45px auto 0;
+  padding: 12px 30px;
+  border-radius: 30px;
+  text-decoration: none;
+  color: white;
+  background: linear-gradient(90deg, #963cc0, #d64d91);
+  box-shadow: 0 0 25px #b94cbb55;
+  transition: .3s;
+}
+
+.back:hover {
+  transform: scale(1.05);
+}
+
+footer {
+  text-align: center;
+  margin-top: 45px;
+  color: #85758f;
+  font-size: 12px;
+}
+
+@keyframes beat {
+  0%, 100% { transform: scale(1); }
+  50% { transform: scale(1.2); }
+}
+
+@keyframes appear {
+  from {
+    opacity: 0;
+    transform: translateY(25px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@media (max-width: 600px) {
+  .container {
+    padding: 45px 0;
+  }
+
+  .memory {
+    padding: 20px;
+  }
+
+  .memory p,
+  .question p {
+    font-size: 14px;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<main class="container">
+
+<header>
+  <div class="tag">OUR MEMORIES</div>
+  <h1>ذكرياتنا ❤️</h1>
+  <p class="subtitle">
+    في ذكريات مهما عدى عليها وقت، بتفضل عايشة جوانا
+  </p>
+</header>
+
+<section>
+
+  <div class="memory">
+    <span class="memory-number">01 · THE FIRST WORDS</span>
+    <h2>فاكرة أول مرة؟</h2>
+    <p>
+      فاكرة أول يوم قولتيلي فيه بحبك؟
+      فاكرة إحساسنا وقتها كان عامل إزاي؟
+      يمكن كانت مجرد كلمات بسيطة،
+      لكنها بالنسبالي كانت بداية لحكاية جميلة
+      هتفضل من الذكريات اللي عمري ما أنساها.
+    </p>
+  </div>
+
+  <div class="memory">
+    <span class="memory-number">02 · YOUR LOVE</span>
+    <h2>فاكرة كنتي بتحبيني قد إيه؟</h2>
+    <p>
+      فاكرة اهتمامك بيا؟
+      فاكرة كلامك الحلو وتفاصيلك الصغيرة؟
+      فاكرة قد إيه كانت بتفرق معايا
+      أبسط حاجة منك؟
+      كانت لحظات جميلة وغالية على قلبي.
+    </p>
+  </div>
+
+  <div class="memory">
+    <span class="memory-number">03 · OUR TALKS</span>
+    <h2>فاكرة كلامنا؟</h2>
+    <p>
+      فاكرة لما كنا بنتكلم بالساعات؟
+      لما كان كل واحد فينا يحكي للتاني يومه
+      وتفاصيله، ونفضل نتكلم من غير ما نحس بالوقت؟
+      كانت مكالمات وكلام ليهم طعم مختلف.
+    </p>
+  </div>
+
+  <div class="memory">
+    <span class="memory-number">04 · HAPPY MOMENTS</span>
+    <h2>أسعد لحظات حياتنا</h2>
+    <p>
+      فاكر يا رورو أسعد لحظات حياتنا مع بعض؟
+      فاكر الضحك والهزار والكلام اللي كان بينا؟
+      يمكن التفاصيل دي تعدي على ناس كتير عادية،
+      لكنها بالنسبالي كانت لحظات غالية
+      وهتفضل جزء جميل من حكايتي.
+    </p>
+  </div>
+
+  <div class="memory">
+    <span class="memory-number">05 · LITTLE DETAILS</span>
+    <h2>التفاصيل الصغيرة</h2>
+    <p>
+      فاكرة يا رورو لما كنا بنستنى بعض عشان نتكلم؟
+      لما رسالة صغيرة منك كانت كفيلة تغيّر يومي كله؟
+      يمكن الحاجات دي كانت بسيطة،
+      لكن كانت بالنسبالي من أجمل تفاصيل أيامي.
+    </p>
+  </div>
+
+  <div class="memory">
+    <span class="memory-number">06 · TIME FLIES</span>
+    <h2>الوقت كان بيجري</h2>
+    <p>
+      فاكرة لما كنا بنبدأ كلام ونقول هنقعد شوية،
+      وفجأة نلاقي الوقت عدى؟
+      كان دايمًا فيه كلام تاني عايزين نحكيه،
+      وحكايات تانية نشاركها،
+      وضحكة تيجي وسط الكلام من غير أي سبب.
+    </p>
+  </div>
+
+  <div class="memory">
+    <span class="memory-number">07 · I MISS YOU</span>
+    <h2>وحشتيني</h2>
+    <p>
+      وحشتيني موت يا رورو،
+      ووحشني وجودك وتفاصيل أيامنا القديمة.
+      ساعات الذكريات بترجع في بالي من غير ميعاد،
+      وأفتكر قد إيه كانت اللحظات دي غالية عندي.
+    </p>
+  </div>
+
+  <div class="memory">
+    <span class="memory-number">08 · A LAST MESSAGE</span>
+    <h2>رسالة أخيرة</h2>
+    <p>
+      يمكن مش كل حاجة مشيت زي ما تمنينا،
+      ويمكن حصلت بينا حاجات صعبة،
+      لكن مش معنى كده إن الذكريات الحلوة ملهاش قيمة.
+      أنا مقدّر كل لحظة جميلة عشناها،
+      وبتمنالك دايمًا راحة البال والسعادة.
+    </p>
+  </div>
+
+  <div class="question">
+    <div class="heart">❤️</div>
+    <h2>عارفة يا رورو؟</h2>
+    <p>
+      الذكريات دي بالنسبالي مش مجرد كلام مكتوب،
+      دي أيام عشتها ومواقف لسه فاكرها،
+      وبفتكرها بكل تقدير وامتنان.
+      بتمنالك من قلبي كل السعادة والخير،
+      وربنا يكتبلك كل حاجة جميلة.
+    </p>
+  </div>
+
+  <div class="closing">
+    "بعض الذكريات مش بنرجعلها عشان نعيش الماضي،
+    بنرجعلها عشان نفتكر إن كان فيه أيام جميلة تستحق الامتنان."
+    <br><br>
+    ❤️
+  </div>
+
+</section>
+
+<a href="index.html" class="back">العودة للرئيسية</a>
+
+<footer>
+  Made with love ❤️
+</footer>
+
+</main>
+
+</body>
+</html>
